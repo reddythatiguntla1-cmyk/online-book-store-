@@ -17,7 +17,7 @@ function displayBooks(bookItems) {
         card.innerHTML = `
             <h3>${book.title}</h3>
             <p>Author: ${book.author}</p>
-            <p>Price: ₹${book.price}</p>
+            <p>Price: &#8377;${book.price}</p>
             <button>Add to Cart</button>
         `;
 
@@ -27,7 +27,7 @@ function displayBooks(bookItems) {
 
 async function loadBooks() {
     try {
-        const response = await fetch("https://online-book-store-2.applyncloud.apps.applyn.co.in/api/books");
+        const response = await fetch("https://online-book-store.applyncloud.apps.applyn.co.in/api/books");
         if (!response.ok) {
             throw new Error("Unable to load books");
         }
