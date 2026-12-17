@@ -27,8 +27,7 @@ function displayBooks(bookItems) {
 
 async function loadBooks() {
     try {
-        const response = await fetch("http://localhost:5000/api/books");
-
+        const response = await fetch("https://online-book-store-2.applyncloud.apps.applyn.co.in/api/books");
         if (!response.ok) {
             throw new Error("Unable to load books");
         }
