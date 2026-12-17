@@ -10,3 +10,12 @@
   "author": "",
   "license": "ISC"
 }
+
+{
+  "name": "online-book-store-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo Static site ready"
+  }
+}
+
